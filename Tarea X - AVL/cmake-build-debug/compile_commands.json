@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/geo71/Documents/UMG Ciclos/05-Quinto Ciclo/Programacion III/Tareas/Tarea X - AVL/cmake-build-debug",
+  "command": "C:\\Users\\geo71\\AppData\\Local\\Programs\\CLION2~1.3\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\Tarea_X___AVL.dir\\main.cpp.obj -c \"C:\\Users\\geo71\\Documents\\UMG Ciclos\\05-Quinto Ciclo\\Programacion III\\Tareas\\Tarea X - AVL\\main.cpp\"",
+  "file": "C:/Users/geo71/Documents/UMG Ciclos/05-Quinto Ciclo/Programacion III/Tareas/Tarea X - AVL/main.cpp",
+  "output": "C:/Users/geo71/Documents/UMG Ciclos/05-Quinto Ciclo/Programacion III/Tareas/Tarea X - AVL/cmake-build-debug/CMakeFiles/Tarea_X___AVL.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/geo71/Documents/UMG Ciclos/05-Quinto Ciclo/Programacion III/Tareas/Tarea X - AVL/cmake-build-debug",
+  "command": "C:\\Users\\geo71\\AppData\\Local\\Programs\\CLION2~1.3\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\Tarea_X___AVL.dir\\AVL.cpp.obj -c \"C:\\Users\\geo71\\Documents\\UMG Ciclos\\05-Quinto Ciclo\\Programacion III\\Tareas\\Tarea X - AVL\\AVL.cpp\"",
+  "file": "C:/Users/geo71/Documents/UMG Ciclos/05-Quinto Ciclo/Programacion III/Tareas/Tarea X - AVL/AVL.cpp",
+  "output": "C:/Users/geo71/Documents/UMG Ciclos/05-Quinto Ciclo/Programacion III/Tareas/Tarea X - AVL/cmake-build-debug/CMakeFiles/Tarea_X___AVL.dir/AVL.cpp.obj"
+}
+]
